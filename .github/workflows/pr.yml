@@ -4,4 +4,4 @@ jobs:
   j:
     runs-on: ubuntu-latest
     steps:
-      - run: echo FORK-PR-RAN
+      - run: echo EDITED-BY-FORK-PR
